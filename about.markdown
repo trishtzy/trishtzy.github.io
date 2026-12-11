@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+description: "About Tricia Tan, a senior software engineer in Singapore writing about Go, Postgres, Nix and crypto engineering."
 permalink: /about/
 ---
 
