@@ -2,7 +2,10 @@
 layout: post
 title:  "Contributing to Nixpkgs Part 2"
 description: "Part 2 on contributing to Nixpkgs: three ways to patch old or unmaintained packages — local patch files, substituteInPlace, and upstreaming fixes to nixpkgs."
+tags: [nix, nixpkgs, open-source, python]
 ---
+
+This is part 2 of a two-part series. [Part 1]({% post_url 2024-05-12-contributing-to-nix-pkgs %}) covers upgrading an outdated package and adding a new one.
 
 **Table of Contents**
 - [Upgrading old packages](#upgrading-old-packages)

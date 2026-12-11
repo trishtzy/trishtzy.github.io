@@ -9,3 +9,28 @@
   margin-top: $spacing-unit;
   margin-bottom: $spacing-unit;
 }
+
+.related-posts {
+  margin-top: $spacing-unit * 2;
+  padding-top: $spacing-unit;
+  border-top: 1px solid $grey-color-light;
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  ul {
+    margin-left: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: $spacing-unit / 2;
+  }
+
+  p {
+    margin-bottom: 0;
+    color: $grey-color;
+    font-size: $small-font-size;
+  }
+}
