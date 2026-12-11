@@ -187,7 +187,7 @@ Startup order matters here. The server has a readiness probe against `/api/v1/he
 
 The worktree commands are ordinary devenv scripts with descriptions and declared dependencies. The `commands` script lists them with their descriptions, giving agents one place to discover how to create, start and remove an environment.
 
-![Four terminal panes, one per git worktree, each running process-compose with the server, docs, chat and both dashboards up; every pane's public dashboard listens on a different port: 5194, 5234, 5184 and 5204.](/assets/img/worktree-process-compose-ss.png)
+![Four terminal panes, one per git worktree, each running process-compose with the server, docs, chat and both dashboards up; every pane's public dashboard listens on a different port: 5194, 5234, 5184 and 5204.](/assets/img/worktree-process-compose-ss.webp)
 *Figure 6. Four worktrees running `devenv up` side by side, each stack on its own port block.*
 
 ## Giving agents a repeatable starting point
