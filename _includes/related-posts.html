@@ -1,0 +1,46 @@
+{%- comment -%}
+  Up to three other posts, the ones sharing the most tags with this post first.
+  If fewer than three share a tag, the newest posts fill the remaining slots.
+  Plain Liquid, because GitHub Pages does not run custom plugins.
+{%- endcomment -%}
+{%- assign max_related = 3 -%}
+{%- assign related = "" | split: "" -%}
+{%- assign related_urls = "" | split: "" -%}
+{%- assign tag_count = page.tags | size -%}
+
+{%- for wanted in (1..tag_count) reversed -%}
+  {%- for post in site.posts -%}
+    {%- if related.size >= max_related -%}{%- break -%}{%- endif -%}
+    {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+    {%- assign shared = 0 -%}
+    {%- for tag in post.tags -%}
+      {%- if page.tags contains tag -%}{%- assign shared = shared | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if shared == wanted -%}
+      {%- assign related = related | push: post -%}
+      {%- assign related_urls = related_urls | push: post.url -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+
+{%- for post in site.posts -%}
+  {%- if related.size >= max_related -%}{%- break -%}{%- endif -%}
+  {%- if post.url == page.url or related_urls contains post.url -%}{%- continue -%}{%- endif -%}
+  {%- assign related = related | push: post -%}
+{%- endfor -%}
+
+{%- if related.size > 0 -%}
+<nav class="related-posts" aria-labelledby="related-posts-heading">
+  <h2 id="related-posts-heading">Keep reading</h2>
+  <ul>
+    {%- for post in related %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      {%- if post.description %}
+      <p>{{ post.description | escape }}</p>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>
+{%- endif -%}

@@ -2,6 +2,7 @@
 layout: post
 title:  "Contributing to Nixpkgs"
 description: "A step-by-step guide to contributing to Nixpkgs — how to upgrade an outdated package and add a brand-new one, walked through with real pull request examples."
+tags: [nix, nixpkgs, open-source, go, python]
 ---
 
 I've been starting to use [nix flake](https://nixos.wiki/wiki/Flakes) or [devenv](https://devenv.sh/) to manage my development environments. It saves me a lot of hassle when I need to develop on a new machine, which happened once (that's more than enough!) or when you've got an uncooperative teammate who decides to use a different psql version from the rest of the team and you got to upgrade yours to ensure generated files output the same version.
@@ -9,6 +10,8 @@ I've been starting to use [nix flake](https://nixos.wiki/wiki/Flakes) or [devenv
 Regardless, nix flakes solves this problem. Everyone will now have the same dev environment (assuming you managed to convince the team to use nix flake). That means, the same psql version or any tooling needed.
 
 I've been enjoying Flakes so much that a good friend of mine has encouraged me to contribute to Nixpkgs! So here's a guide if you ever want to help update an outdated package or even add one that does not exist in the repository.
+
+This is part 1 of a two-part series. [Part 2]({% post_url 2024-05-15-contributing-to-nix-pkgs-part-2 %}) covers patching old or unmaintained packages.
 
 **Table of Contents**
 - [Upgrading an outdated upstream package](#upgrading-an-outdated-upstream-package)

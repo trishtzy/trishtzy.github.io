@@ -3,7 +3,7 @@ layout: post
 title:  "Scaling Solo Development with Agents, devenv and Git Worktrees"
 description: "How I use devenv and git worktrees to let coding agents develop and test changes in parallel, so I can review and merge more work with less waiting."
 date:   2026-10-27 12:00:00 +0800
-tags: [nix, devenv, git-worktree, postgres, go, developer-experience, launchd, nix-darwin, direnv, process-compose]
+tags: [nix, devenv, git, git-worktree, postgres, go, developer-experience, launchd, nix-darwin, direnv, process-compose]
 ---
 
 I want to scale what I can ship as an individual developer: more pull requests, more completed features and more commits merged into `master`. Watching [@poteto's talk on building trust in coding agents](https://x.com/poteto/status/2102050467505430555) made that ambition feel practical. A team of coding agents can take on separate changes in parallel, while I direct the work, review the results and decide what ships. The opportunity is to turn one dev's judgment into a larger volume of tested, merged code.
