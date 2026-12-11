@@ -107,7 +107,7 @@ $ git bisect run ./test.sh
 
 It's often helpful to break up the work into sub branches that build on top of each other.
 
-[![](https://mermaid.ink/img/pako:eNqVkbEKwzAMRH8laG4oTTbPhX5AVy-KrcQmtR1UeSgh_14XSpeSpNV0oKe7A81gkiVQMHi5ME5Ox6qMSSF4-dYdYzSu6gklMx25Q1NPyFKf3qwjM6YsG8S_zs2uc7Pt_LkM6OOP6GrIas1216Fdy4YDBOLSzpY_zK-NBnEUSIMq0iKPGnRcCodZ0vURDSjhTAfIk0Whs8eBMYDq8Xan5QkE95y-?type=png)](https://mermaid.live/edit#pako:eNqVkbEKwzAMRH8laG4oTTbPhX5AVy-KrcQmtR1UeSgh_14XSpeSpNV0oKe7A81gkiVQMHi5ME5Ox6qMSSF4-dYdYzSu6gklMx25Q1NPyFKf3qwjM6YsG8S_zs2uc7Pt_LkM6OOP6GrIas1216Fdy4YDBOLSzpY_zK-NBnEUSIMq0iKPGnRcCodZ0vURDSjhTAfIk0Whs8eBMYDq8Xan5QkE95y-)
+[![Git graph before the rebase: feature/rbac-part-1 branches off main, feature/rbac-part-2 builds on part 1 and feature/rbac-part-3 builds on part 2, while main has moved ahead by two commits.](https://mermaid.ink/img/pako:eNqVkbEKwzAMRH8laG4oTTbPhX5AVy-KrcQmtR1UeSgh_14XSpeSpNV0oKe7A81gkiVQMHi5ME5Ox6qMSSF4-dYdYzSu6gklMx25Q1NPyFKf3qwjM6YsG8S_zs2uc7Pt_LkM6OOP6GrIas1216Fdy4YDBOLSzpY_zK-NBnEUSIMq0iKPGnRcCodZ0vURDSjhTAfIk0Whs8eBMYDq8Xan5QkE95y-?type=png)](https://mermaid.live/edit#pako:eNqVkbEKwzAMRH8laG4oTTbPhX5AVy-KrcQmtR1UeSgh_14XSpeSpNV0oKe7A81gkiVQMHi5ME5Ox6qMSSF4-dYdYzSu6gklMx25Q1NPyFKf3qwjM6YsG8S_zs2uc7Pt_LkM6OOP6GrIas1216Fdy4YDBOLSzpY_zK-NBnEUSIMq0iKPGnRcCodZ0vURDSjhTAfIk0Whs8eBMYDq8Xan5QkE95y-)
 
 Each part branch is what you will submit for code review, and the final part, `feature/rbac-part-3` is what the final state looks like.
 
@@ -125,7 +125,7 @@ Updated the following refs with --update-refs:
 
 Now your git tree should look like this:
 
-[![](https://mermaid.ink/img/pako:eNqVkLEOwjAMRH-l8twK0W6ZkfgA1ixu4jZRSVIZZ0BV_50gsZaAp5N8fnfyBiZZAgWzlyvj6nRsypgUgpff9cgYjWsmQslMJx7RdCuydOeP15FZUpYvjn_JfZXcV_pXLw-zhyphOMqGFgJxQG_L07f3RoM4CqRBFWmRFw067sWHWdLtGQ0o4Uwt5NWi0MXjzBhATXh_0P4CVQ-WWQ?type=png)](https://mermaid.live/edit#pako:eNqVkLEOwjAMRH-l8twK0W6ZkfgA1ixu4jZRSVIZZ0BV_50gsZaAp5N8fnfyBiZZAgWzlyvj6nRsypgUgpff9cgYjWsmQslMJx7RdCuydOeP15FZUpYvjn_JfZXcV_pXLw-zhyphOMqGFgJxQG_L07f3RoM4CqRBFWmRFw067sWHWdLtGQ0o4Uwt5NWi0MXjzBhATXh_0P4CVQ-WWQ)
+[![Git graph after the rebase: the three feature branches are still stacked on each other, and feature/rbac-part-1 now starts from the latest commit on main.](https://mermaid.ink/img/pako:eNqVkLEOwjAMRH-l8twK0W6ZkfgA1ixu4jZRSVIZZ0BV_50gsZaAp5N8fnfyBiZZAgWzlyvj6nRsypgUgpff9cgYjWsmQslMJx7RdCuydOeP15FZUpYvjn_JfZXcV_pXLw-zhyphOMqGFgJxQG_L07f3RoM4CqRBFWmRFw067sWHWdLtGQ0o4Uwt5NWi0MXjzBhATXh_0P4CVQ-WWQ?type=png)](https://mermaid.live/edit#pako:eNqVkLEOwjAMRH-l8twK0W6ZkfgA1ixu4jZRSVIZZ0BV_50gsZaAp5N8fnfyBiZZAgWzlyvj6nRsypgUgpff9cgYjWsmQslMJx7RdCuydOeP15FZUpYvjn_JfZXcV_pXLw-zhyphOMqGFgJxQG_L07f3RoM4CqRBFWmRFw067sWHWdLtGQ0o4Uwt5NWi0MXjzBhATXh_0P4CVQ-WWQ)
 
 References:
 
